@@ -1,0 +1,7684 @@
+{
+  "iphone15pro": {
+    "storage": [
+      "128 GB",
+      "256 GB",
+      "512 GB",
+      "1 TB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iphone-15-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iphone15": {
+    "storage": [
+      "128 GB",
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iphone-15/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iphone14pro": {
+    "storage": [
+      "128 GB",
+      "256 GB",
+      "512 GB",
+      "1 TB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iphone-14-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iphone14": {
+    "storage": [
+      "128 GB",
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iphone-14/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iphone13": {
+    "storage": [
+      "128 GB",
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iphone-13/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "s24ultra": {
+    "storage": [
+      "256 GB",
+      "512 GB",
+      "1 TB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-s24-ultra-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "s24": {
+    "storage": [
+      "128 GB",
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-s24-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "s23": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-s23-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oneplus12": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oneplus-12-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oneplus11": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oneplus-11-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "pixel8": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/google-pixel-8/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "pixel7": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/google-pixel-7/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivo": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-x100-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppo": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-reno11-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-12-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "xiaomi": {
+    "storage": [
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/xiaomi-14-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iqoo": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iqoo-12-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "poco": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/poco-f6-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "nothing": {
+    "storage": [
+      "128 GB",
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/nothing-phone-2/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "tecno": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/tecno-camon-30-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "infinix": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/infinix-gt-20-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxytab": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-tab-s9-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "onepluspad": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oneplus-pad/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "googlepixel10": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/google-pixel-10/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "googlepixel10pro": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/google-pixel-10-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "googlepixel10proxl": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/google-pixel-10-pro-xl/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "googlepixel6a": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/google-pixel-6a/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "googlepixel7pro": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/google-pixel-7-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "googlepixel7a": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/google-pixel-7a/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "googlepixel8pro": {
+    "storage": [
+      "128 GB",
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/google-pixel-8-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iphone11": {
+    "storage": [
+      "64 GB",
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iphone-11/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iphone11pro": {
+    "storage": [
+      "64 GB",
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iphone-11-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iphone11promax": {
+    "storage": [
+      "64 GB",
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iphone-11-pro-max/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iphone12": {
+    "storage": [
+      "64 GB",
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iphone-12/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iphone12mini": {
+    "storage": [
+      "64 GB",
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iphone-12-mini/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iphone12pro": {
+    "storage": [
+      "128 GB",
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iphone-12-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iphone12promax": {
+    "storage": [
+      "128 GB",
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iphone-12-pro-max/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iphone13mini": {
+    "storage": [
+      "128 GB",
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iphone-13-mini-2/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oneplus10pro5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oneplus-10-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oneplus10r5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oneplus-10r-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oneplus10t5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oneplus-10t-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oneplus115gmarbleedition": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oneplus-11-5g-marble-edition/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oneplus11r5g": {
+    "storage": [
+      "128 GB",
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oneplus-11r-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oneplus12r5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oneplus-12r-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oneplus13": {
+    "storage": [
+      "256 GB",
+      "512 GB",
+      "1 TB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oneplus-13/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iphone15promax": {
+    "storage": [
+      "256 GB",
+      "512 GB",
+      "1 TB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iphone-15-pro-max/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iphone16": {
+    "storage": [
+      "128 GB",
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iphone-16/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iphone16plus": {
+    "storage": [
+      "128 GB",
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iphone-16-plus/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iphone16pro": {
+    "storage": [
+      "128 GB",
+      "256 GB",
+      "512 GB",
+      "1 TB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iphone-16-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iphone16promax": {
+    "storage": [
+      "256 GB",
+      "512 GB",
+      "1 TB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iphone-16-pro-max/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iphone16e": {
+    "storage": [
+      "128 GB",
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iphone-16e/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iphone17": {
+    "storage": [
+      "256 GB",
+      "512 GB",
+      "1 TB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iphone-17/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iphone17pro": {
+    "storage": [
+      "256 GB",
+      "512 GB",
+      "1 TB",
+      "2 TB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iphone-17-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iphone17promax": {
+    "storage": [
+      "256 GB",
+      "512 GB",
+      "1 TB",
+      "2 TB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iphone-17-pro-max/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iphone13pro": {
+    "storage": [
+      "128 GB",
+      "256 GB",
+      "512 GB",
+      "1 TB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iphone-13-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iphone13promax": {
+    "storage": [
+      "128 GB",
+      "256 GB",
+      "512 GB",
+      "1 TB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iphone-13-pro-max/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iphone14plus": {
+    "storage": [
+      "128 GB",
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iphone-14-plus/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iphone14promax": {
+    "storage": [
+      "128 GB",
+      "256 GB",
+      "512 GB",
+      "1 TB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iphone-14-pro-max/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iphone15plus": {
+    "storage": [
+      "128 GB",
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iphone-15-plus/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivos1": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-s1/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivos1pro": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-s1-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivot15g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-t1-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivot1pro5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-t1-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivot25g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-t2-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivot2pro5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-t2-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivot2x5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-t2x-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivot35g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-t3-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivot3lite5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-t3-lite-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oneplus13r": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oneplus-13r/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oneplus13s5g": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oneplus-13s-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oneplus15": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oneplus-15/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oneplus15r5g": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oneplus-15r-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oneplus6t": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oneplus-6t/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oneplus7": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oneplus-7/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oneplus7pro": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oneplus-7-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oneplus7t": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oneplus-7t/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oneplus7tpro": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oneplus-7t-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxys10": {
+    "storage": [
+      "128 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-s10/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxys10lite": {
+    "storage": [
+      "128 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-s10-lite/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxys10plus": {
+    "storage": [
+      "128 GB",
+      "512 GB",
+      "1 TB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-s10-plus/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxys10e": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-s10e/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxys20": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-s20/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxys20fe": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-s20-fe/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxys20fe5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-s20-fe-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxys20plus": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-s20-plus/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxys20ultra": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-s20-ultra/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "redmi11litene5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/redmi-11-lite-ne-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "redmi135g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/redmi-13-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "redmi13c4g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/redmi-13c-4g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "redmi13c5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/redmi-13c-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "redmi14c5g": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/redmi-14c-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "redmi155g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/redmi-15-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "redmia1": {
+    "storage": [
+      "32 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/redmi-a1/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "redmia1plus": {
+    "storage": [
+      "32 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/redmi-a1-plus/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "redmia2": {
+    "storage": [
+      "32 GB",
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/redmi-a2/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iqoo115g": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iqoo-11-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iqoo135g": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iqoo-13-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iqoo15": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iqoo-15/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iqoo75g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iqoo-7-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iqoo7legend5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iqoo-7-legend-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iqoo95g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iqoo-9-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iqoo9pro5g": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iqoo-9-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iqoo9se5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iqoo-9-se-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppoa15": {
+    "storage": [
+      "32 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-a15/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppoa15s": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-a15s/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppoa16": {
+    "storage": [
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-a16/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppoa16e": {
+    "storage": [
+      "32 GB",
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-a16e/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppoa16k": {
+    "storage": [
+      "32 GB",
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-a16k/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppoa17": {
+    "storage": [
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-a17/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppoa17k": {
+    "storage": [
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-a17k/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppoa18": {
+    "storage": [
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-a18/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppoa1k": {
+    "storage": [
+      "32 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-a1k/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme10": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-10/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme10pro5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-10-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme10proplus5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-10-pro-plus-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme115g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-11-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme11pro5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-11-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme11proplus5g": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-11-pro-plus-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme11x5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-11x-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme125g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-12-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme12plus5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-12-plus-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "pococ3": {
+    "storage": [
+      "32 GB",
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/poco-c3/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "pococ31": {
+    "storage": [
+      "32 GB",
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/poco-c31/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "pococ50": {
+    "storage": [
+      "32 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/poco-c50/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "pococ55": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/poco-c55/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "pococ755g": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/poco-c75-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "pocof3gt": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/poco-f3-gt/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "pocof45g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/poco-f4-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "pocof55g": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/poco-f5-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "motoedge405g": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/moto-edge-40-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "motoedge40neo5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/moto-edge-40-neo-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "motoedge505g": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/moto-edge-50-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "motoedge50fusion5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/moto-edge-50-fusion-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "motoedge50neo5g": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/moto-edge-50-neo-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "motoedge50ultra5g": {
+    "storage": [
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/moto-edge-50-ultra-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "motoedge605g": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/moto-edge-60-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "motoedge60fusion5g": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/moto-edge-60-fusion-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "infinixgt10pro5g": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/infinix-gt-10-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "infinixgt305g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/infinix-gt-30-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "infinixgt30pro5g": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/infinix-gt-30-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "infinixhot505g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/infinix-hot-50-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "infinixnote12pro5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/infinix-note-12-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "infinixnote40pro5g": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/infinix-note-40-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "infinixnote40proplus5g": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/infinix-note-40-pro-plus-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "infinixnote40x5g": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/infinix-note-40x-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "cmfbynothing1": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/cmf-by-nothing-1/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "cmfbynothingphone2pro": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/cmf-by-nothing-phone-2-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "nothing2aplus5g": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/nothing-2a-plus-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "nothingphone1": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/nothing-phone-1/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "nothingphone2a5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/nothing-phone-2a-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "nothingphone3": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/nothing-phone-3/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "nothingphone3a": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/nothing-phone-3a/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "nothingphone3apro": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/nothing-phone-3a-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "tecnophantomvfold5g": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/tecno-phantom-v-fold-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "tecnophantomx": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/tecno-phantom-x/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "tecnophantomx25g": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/tecno-phantom-x2-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "tecnophantomx2pro5g": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/tecno-phantom-x2-pro-5g-2/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "tecnopop95g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/tecno-pop-9-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "tecnopova6neo5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/tecno-pova-6-neo-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "tecnopova6pro5g": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/tecno-pova-6-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "tecnopova75g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/tecno-pova-7-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iphone6s": {
+    "storage": [
+      "16 GB",
+      "32 GB",
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iphone-6s/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iphone6splus": {
+    "storage": [
+      "16 GB",
+      "32 GB",
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iphone-6s-plus/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iphone7": {
+    "storage": [
+      "32 GB",
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iphone-7/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iphone7plus": {
+    "storage": [
+      "32 GB",
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iphone-7-plus/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iphone8": {
+    "storage": [
+      "64 GB",
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iphone-8/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iphone8plus": {
+    "storage": [
+      "64 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iphone-8-plus/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iphoneair": {
+    "storage": [
+      "256 GB",
+      "512 GB",
+      "1 TB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iphone-air/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iphonese2ndgeneration2020": {
+    "storage": [
+      "64 GB",
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iphone-se-2nd-generation-2020/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iphonese3rdgeneration2022": {
+    "storage": [
+      "64 GB",
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iphone-se-3rd-generation-2022/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iphonex": {
+    "storage": [
+      "64 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iphone-x/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iphonexr": {
+    "storage": [
+      "64 GB",
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iphone-xr/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iphonexs": {
+    "storage": [
+      "64 GB",
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iphone-xs/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iphonexsmax": {
+    "storage": [
+      "64 GB",
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iphone-xs-max/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "googlepixel8a": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/google-pixel-8a/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "googlepixel9": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/google-pixel-9/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "googlepixel9pro": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/google-pixel-9-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "googlepixel9profold": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/google-pixel-9-pro-fold/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "googlepixel9proxl": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/google-pixel-9-pro-xl/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "googlepixel9a": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/google-pixel-9a/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "infinixnote50s5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/infinix-note-50s-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "infinixnote50x5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/infinix-note-50x-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "infinixzero405g": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/infinix-zero-40-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "infinixzero5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/infinix-zero-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "infinixzero5g2023": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/infinix-zero-5g-2023/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "infinixzeroflip5g": {
+    "storage": [
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/infinix-zero-flip-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iqoo9t5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iqoo-9t-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iqooneo105g": {
+    "storage": [
+      "128 GB",
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iqoo-neo10-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iqooneo10r": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iqoo-neo-10r/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iqooneo65g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iqoo-neo-6-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iqooneo75g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iqoo-neo-7-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iqooneo7pro5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iqoo-neo-7-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iqooneo9pro5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iqoo-neo-9-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iqooz105g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iqoo-z10-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iqooz10lite5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iqoo-z10-lite-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iqooz10r5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iqoo-z10r-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iqooz10x5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iqoo-z10x-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iqooz35g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iqoo-z3-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iqooz55g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iqoo-z5-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iqooz65g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iqoo-z6-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iqooz6lite5g": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iqoo-z6-lite-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iqooz6pro5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iqoo-z6-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iqooz75g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iqoo-z7-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iqooz7pro5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iqoo-z7-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iqooz7s5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iqoo-z7s-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iqooz95g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iqoo-z9-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iqooz9lite5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iqoo-z9-lite-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iqooz9s5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iqoo-z9s-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iqooz9spro5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iqoo-z9s-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "iqooz9x5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/iqoo-z9x-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "motoedge60pro5g": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/moto-edge-60-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "motoedge60stylus5g": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/moto-edge-60-stylus-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "motog345g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/moto-g34-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "motog355g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/moto-g35-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "motog455g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/moto-g45-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "motog545g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/moto-g54-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "motog60": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/moto-g60/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "motog645g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/moto-g64-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "motog67power5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/moto-g67-power-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "motog845g": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/moto-g84-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "motog855g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/moto-g85-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "motog86power5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/moto-g86-power-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "motog965g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/moto-g96-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "motorazr405g": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/moto-razr-40-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "motorazr40ultra5g": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/moto-razr-40-ultra-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "motorazr50": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/moto-razr-50/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "motorazr50ultra5g": {
+    "storage": [
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/moto-razr-50-ultra-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "nothingphone4a": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/nothing-phone-4a/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "nothingphone4apro": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/nothing-phone-4a-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oneplus8": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oneplus-8/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oneplus8pro": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oneplus-8-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oneplus8t": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oneplus-8t/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oneplus95g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oneplus-9-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oneplus9pro5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oneplus-9-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oneplus9r5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oneplus-9r-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oneplus9rt5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oneplus-9rt-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oneplusnord25g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oneplus-nord-2-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oneplusnord2t5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oneplus-nord-2t-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oneplusnord35g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oneplus-nord-3-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oneplusnord45g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oneplus-nord-4-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oneplusnord55g": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oneplus-nord-5-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oneplusnord5g": {
+    "storage": [
+      "64 GB",
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oneplus-nord-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oneplusnordce5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oneplus-nord-ce-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oneplusnordce25g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oneplus-nord-ce2-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oneplusnordce2lite5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oneplus-nord-ce2-lite-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oneplusnordce35g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oneplus-nord-ce3-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oneplusnordce3lite5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oneplus-nord-ce3-lite-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oneplusnordce45g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oneplus-nord-ce4-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oneplusnordce4lite5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oneplus-nord-ce4-lite-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oneplusnordce55g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oneplus-nord-ce5-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oneplusopen": {
+    "storage": [
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oneplus-open/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppoa35g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-a3-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppoa3pro5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-a3-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppoa31": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-a31/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppoa332020": {
+    "storage": [
+      "32 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-a33-2020/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppoa38": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-a38/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppoa3x5g": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-a3x-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppoa52020": {
+    "storage": [
+      "32 GB",
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-a5-2020/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppoa55g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-a5-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppoa5pro5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-a5-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppoa52": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-a52/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppoa53": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-a53/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppoa54": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-a54/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppoa572022": {
+    "storage": [
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-a57-2022/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppoa58": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-a58/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppoa595g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-a59-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppoa745g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-a74-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppoa76": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-a76/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppoa772022": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-a77-2022/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppoa77s": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-a77s/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppoa785g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-a78-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppoa795g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-a79-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppoa92020": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-a9-2020/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppoa96": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-a96/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppof11proavengeredition": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-f11-pro-avenger-edition-oppo-f11-pro-avenger-edition/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppof15": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-f15/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppof17": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-f17/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppof17pro": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-f17-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppof19": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-f19/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppof19pro": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-f19-pro-2/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppof19proplus5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-f19-pro-plus-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppof19s": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-f19-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppof21pro": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-f21-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppof21pro5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-f21-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppof21spro": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-f21s-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppof21spro5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-f21s-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppof235g": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-f23-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppof25pro5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-f25-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppof275g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-f27-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppof27proplus5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-f27-pro-plus-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppof295g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-f29-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppof29pro5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-f29-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppof315g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-f31-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppof31pro5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-f31-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppof31proplus5g": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-f31-pro-plus-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppofindx8": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-find-x8/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppofindx8pro": {
+    "storage": [
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-find-x8-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppofindx9": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-find-x9/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppok10": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-k10/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppok105g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-k10-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppok12x5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-k12x-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppok135g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-k13-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppok13turbo5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-k13-turbo-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppok13turbopro5g": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-k13-turbo-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppok13x5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-k13x-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "oppok3": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-k3/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "opporeno": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-reno/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "opporeno10xzoom": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-reno-10x-zoom/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "opporeno8t5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-reno-8t-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "opporeno105g": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-reno10-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "opporeno10pro5g": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-reno10-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "opporeno11pro5g": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-reno11-5g-2/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "opporeno125g": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-reno12-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "opporeno12pro5g": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-reno12-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "opporeno135g": {
+    "storage": [
+      "8 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-reno13-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "opporeno13pro5g": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-reno13-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "opporeno145g": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-reno14-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "opporeno14pro5g": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-reno14-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "opporeno155g": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-reno15-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "opporeno15pro5g": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-reno15-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "opporeno15c5g": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-reno15c-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "opporeno2": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-reno2/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "opporeno2f": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-reno2-f/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "opporeno2z": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-reno2-z/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "opporeno3pro": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-reno3-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "opporeno4pro": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-reno4-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "opporeno5pro5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-reno5-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "opporeno65g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-reno6-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "opporeno6pro5g": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-reno6-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "opporeno75g": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-reno7-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "opporeno7pro5g": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-reno7-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "opporeno85g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-reno8-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "opporeno8pro5g": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/oppo-reno8-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "pocof75g": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/poco-f7-5g-2/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "pocom3pro5g": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/poco-m3-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "pocom45g": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/poco-m4-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "pocom4pro": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/poco-m4-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "pocom4pro5g": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/poco-m4-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "pocom5": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/poco-m5/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "pocom65g": {
+    "storage": [
+      "64 GB",
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/poco-m6-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "pocom6plus5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/poco-m6-plus-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "pocom6pro5g": {
+    "storage": [
+      "64 GB",
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/poco-m6-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "pocom75g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/poco-m7-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "pocom7plus5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/poco-m7-plus-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "pocom7pro5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/poco-m7-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "pocox2": {
+    "storage": [
+      "64 GB",
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/poco-x2/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "pocox4pro5g": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/poco-x4-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "pocox55g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/poco-x5-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "pocox5pro5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/poco-x5-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "pocox65g": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/poco-x6-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "pocox6neo5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/poco-x6-neo-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "pocox6pro5g": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/poco-x6-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "pocox75g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/poco-x7-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "pocox7pro5g": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/poco-x7-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme12proplus5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-12-pro-plus-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme12x5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-12x-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme135g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-13-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme13plus5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-13-plus-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme13pro5g": {
+    "storage": [
+      "128 GB",
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-13-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme13proplus5g": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-13-pro-plus-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme14pro5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-14-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme14prolite5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-14-pro-lite-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme14proplus5g": {
+    "storage": [
+      "128 GB",
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-14-pro-plus-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme14t5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-14t-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme14x5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-14x-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme15": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-15/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme15pro": {
+    "storage": [
+      "128 GB",
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-15-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme15t5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-15t-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme15x5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-15x-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme3": {
+    "storage": [
+      "32 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-3/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme3pro": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-3-2/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme3i": {
+    "storage": [
+      "32 GB",
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-3i/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme5": {
+    "storage": [
+      "32 GB",
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-5/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme5pro": {
+    "storage": [
+      "64 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-5-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme5i": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-5i/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme5s": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-5s/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme6": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-6/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme6pro": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-6-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme6i": {
+    "storage": [
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-6i/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme7": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-7/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme7pro": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-7-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme7i": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-7i/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme8": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-8/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme85g": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-8-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme8pro": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-8-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme8i": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-8i/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme9": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-9/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme95g": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-9-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme95gspeededition": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-9-5g-speed-edition/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme9pro5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-9-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme9proplus5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-9-pro-plus-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme9i": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-9i/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realme9i5g": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-9i-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmec12019": {
+    "storage": [
+      "32 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-c1-2019/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmec11": {
+    "storage": [
+      "32 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-c11/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmec112021": {
+    "storage": [
+      "32 GB",
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-c11-2021/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmec12": {
+    "storage": [
+      "32 GB",
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-c12/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmec15": {
+    "storage": [
+      "32 GB",
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-c15/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmec15qualcommedition": {
+    "storage": [
+      "32 GB",
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-c15-qualcomm-edition/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmec20": {
+    "storage": [
+      "32 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-c20/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmec21": {
+    "storage": [
+      "32 GB",
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-c21/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmec21y": {
+    "storage": [
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-c21y/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmec25": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-c25/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmec25s": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-c25s/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmec25y": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-c25y/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmec30": {
+    "storage": [
+      "32 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-c30/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmec31": {
+    "storage": [
+      "32 GB",
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-c31/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmec33": {
+    "storage": [
+      "32 GB",
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-c33/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmec332023": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-c33-2023/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmec51": {
+    "storage": [
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-c51/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmec53": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-c53/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmec55": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-c55/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmec614g": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-c61-4g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmec635g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-c63-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmec655g": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-c65-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmec675g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-c67-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmegt2": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-gt-2/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmegt2pro": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-gt-2-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmegt5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-gt-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmegt65g": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-gt-6-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmegt6t5g": {
+    "storage": [
+      "128 GB",
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-gt-6t-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmegt7dreamedition": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-gt-7-dream-edition/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmegt7pro5g": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-gt-7-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmegt7t5g": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-gt-7t-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmegtmasteredition": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-gt-master-edition/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmegtneo2": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-gt-neo-2/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmegtneo3": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-gt-neo-3/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmegtneo3150w": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-gt-neo-3-150w/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmegtneo3t": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-gt-neo-3t/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmenarzo10": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-narzo-10/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmenarzo20": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-narzo-20/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmenarzo20pro": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-narzo-20-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmenarzo20a": {
+    "storage": [
+      "32 GB",
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-narzo-20a/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmenarzo30": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-narzo-30/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmenarzo305g": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-narzo-30-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmenarzo30pro5g": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-narzo-30-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmenarzo30a": {
+    "storage": [
+      "32 GB",
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-narzo-30a/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmenarzo50": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-narzo-50/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmenarzo505g": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-narzo-50-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmenarzo50pro5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-narzo-50-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmenarzo50a": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-narzo-50a/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmenarzo50aprime": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-narzo-50a-prime/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmenarzo50i": {
+    "storage": [
+      "32 GB",
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-narzo-50i/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmenarzo50iprime": {
+    "storage": [
+      "32 GB",
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-narzo-50i-prime/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmenarzo605g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-narzo-60-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmenarzo60pro5g": {
+    "storage": [
+      "128 GB",
+      "256 GB",
+      "1 TB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-narzo-60-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmenarzo60x5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-narzo-60x-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmenarzo705g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-narzo-70-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmenarzo70pro5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-narzo-70-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmenarzo70turbo5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-narzo-70-turbo-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmenarzo70x5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-narzo-70x-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmenarzo80lite4g": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-narzo-80-lite-4g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmenarzo80lite5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-narzo-80-lite-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmenarzo80pro5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-narzo-80-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmenarzo80x5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-narzo-80x-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmenarzon53": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-narzo-n53/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmenarzon55": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-narzo-n55-choose-your-variant-6gb-128gb-4gb-64gb/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmenarzon614g": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-narzo-n61-4g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmep15g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-p1-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmep1pro5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-p1-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmep2pro5g": {
+    "storage": [
+      "128 GB",
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-p2-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmep35g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-p3-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmep3pro5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-p3-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmep3ultra5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-p3-ultra-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmep3x5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-p3x-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmep45g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-p4-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmep4pro5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-p4-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmex": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-x/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmex2": {
+    "storage": [
+      "64 GB",
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-x2/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmex2pro": {
+    "storage": [
+      "64 GB",
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-x2-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmex3": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-x3/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmex3superzoom": {
+    "storage": [
+      "12 GB",
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-x3-superzoom/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmex50pro": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-x50-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmex7max5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-x7-max-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmex7pro5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-x7-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "realmext": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/realme-xt/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxya03": {
+    "storage": [
+      "32 GB",
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-a03/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxya03core": {
+    "storage": [
+      "32 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-a03-core/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxya04": {
+    "storage": [
+      "32 GB",
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-a014/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxya04s": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-a04s/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxya05": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-a05/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxya05s4g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-a05s-4g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxya064g": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-a06-4g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxya065g": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-a06-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxya07": {
+    "storage": [
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-a07/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxya12": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-a12/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxya13": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-a13/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxya14": {
+    "storage": [
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-a14/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxya145g": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-a14-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxya155g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-a15-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxya165g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-a16-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxya175g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-a17-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxya21s": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-a21s/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxya225g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-a22-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxya23": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-a23/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxya235g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-a23-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxya255g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-a25-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxya265g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-a26-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxya31": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-a31/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxya32": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-a32/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxya335g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-a33-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxya345g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-a34-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxya355g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-a35-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxya365g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-a36-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxya51": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-a51/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxya52s5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-a52s-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxya535g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-a53-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxya545g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-a54-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxya56": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-a56/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxya71": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-a71/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxya72": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-a72/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxya735g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-a73-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxyf04": {
+    "storage": [
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-f04/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxyf054g": {
+    "storage": [
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-f05-4g-choose-your-variant-4gb-64gb/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxyf065g": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-f06-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxyf13": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-f13/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxyf145g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-f14-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxyf155g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-f15-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxyf165g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-f16-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxyf175g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-f17-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxyf22": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-f22/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxyf235g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-f23-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxyf345g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-f34-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxyf365g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-f36-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxyf41": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-f41/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxyf425g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-f42-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxyf545g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-f54-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxyf555g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-f55-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxyf565g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-f56-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxyf62": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-f62/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxym04": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-m04/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxym054g": {
+    "storage": [
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-m05-4g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxym065g": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-m06-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxym12": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-m12/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxym13": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-m13/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxym135g": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-m13-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxym145g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-m14-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxym155g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-m15-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxym165g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-m16-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxym175g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-m17-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxym325g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-m32-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxym32primeedition": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-m32-prime-edition/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxym335g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-m33-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxym345g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-m34-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxym355g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-m35-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxym365g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-m36-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxym425g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-m42-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxym51": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-m51/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxym525g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-m52-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxym535g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-m53-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxym555g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-m55-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxym55s5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-m55s-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxym565g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-m56-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxynote10": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-note-10/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxynote10lite": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-note-10-lite/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxynote10plus": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-note-10-plus/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxynote20": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-note-20/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxynote20ultra5g": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-note-20-ultra-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxynote10plus5g": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-note10-plus-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxys20ultra5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-s20-ultra-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxys215g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-s21-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxys21fe5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-s21-fe-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxys21plus5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-s21-plus-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxys21ultra5g": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-s21-ultra-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxys225g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-s22-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxys22plus5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-s22-plus-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxys22ultra5g": {
+    "storage": [
+      "256 GB",
+      "512 GB",
+      "1 TB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-s22-ultra-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxys23fe5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-s23-fe-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxys23ultra5g": {
+    "storage": [
+      "256 GB",
+      "512 GB",
+      "1 TB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-s23-ultra-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxys24fe5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-s24-fe-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxys24plus5g": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-s24-plus-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxys255g": {
+    "storage": [
+      "128 GB",
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-s25-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxys25edge5g": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-s25-edge-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxys25fe5g": {
+    "storage": [
+      "128 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-s25-fe-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxys25plus5g": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-s25-plus-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxys25ultra5g": {
+    "storage": [
+      "256 GB",
+      "512 GB",
+      "1 TB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-s25-ultra-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxys26": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-s26/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxys26ultra5g": {
+    "storage": [
+      "256 GB",
+      "512 GB",
+      "1 TB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-s26-ultra-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxys9": {
+    "storage": [
+      "64 GB",
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-s9/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxys9plus": {
+    "storage": [
+      "64 GB",
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-s9-plus/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxyzflip": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-z-flip/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxyzflip75g": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-z-flip-7-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxyzflip35g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-z-flip3-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxyzflip45g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-z-flip4-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxyzflip55g": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-z-flip5-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxyzflip65g": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-z-flip6-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxyzfold8": {
+    "storage": [
+      "256 GB",
+      "512 GB",
+      "1 TB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-z-fold-8/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxyzfold8ultra": {
+    "storage": [
+      "256 GB",
+      "512 GB",
+      "1 TB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-z-fold-8-ultra/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxyzfold25g": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-z-fold2-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxyzfold35g": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-z-fold3-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxyzfold45g": {
+    "storage": [
+      "256 GB",
+      "512 GB",
+      "1 TB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-z-fold4-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxyzfold55g": {
+    "storage": [
+      "256 GB",
+      "512 GB",
+      "1 TB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-z-fold5-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxyzfold65g": {
+    "storage": [
+      "256 GB",
+      "512 GB",
+      "1 TB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-z-fold6/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "galaxyzfold75g": {
+    "storage": [
+      "256 GB",
+      "512 GB",
+      "1 TB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/galaxy-z-fold7-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "tecnopova7pro5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/tecno-pova-7-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "tecnopovacurve5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/tecno-pova-curve-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "tecnopovaslim5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/tecno-pova-slim-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "tecnospark30premier5g": {
+    "storage": [
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/tecno-spark-30-premier-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "tecnospark30c5g": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/tecno-spark-30c-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "tecnosparkgo5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/tecno-spark-go-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivot3pro5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-t3-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivot3ultra5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-t3-ultra-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivot3x5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-t3x-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivot45g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-t4-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivot4lite5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-t4-lite-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivot4pro5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-t4-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivot4ultra5g": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-t4-ultra-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivot4r5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-t4r-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivot4x5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-t4x-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivou10": {
+    "storage": [
+      "32 GB",
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-u10/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivou20": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-u20/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivov11": {
+    "storage": [
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-v11/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivov11pro": {
+    "storage": [
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-v11-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivov15": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-v15/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivov15pro": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-v15-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivov17": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-v17/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivov17pro": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-v17-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivov19": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-v19/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivov20": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-v20/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivov202021": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-v20-2021/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivov20pro": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-v20-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivov20se": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-v20-se/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivov215g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-v21-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivov21e5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivov235g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-v23-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivov23pro5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-v23-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivov23e5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-v23e-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivov255g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-t25-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivov25pro5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-v25-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivov275g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-v27-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivov27pro5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-v27-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivov505g": {
+    "storage": [
+      "128 GB",
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-v50e-5g-2/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivov50e5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-v50e-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivov605g": {
+    "storage": [
+      "128 GB",
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-v60-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivov60e5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-v60e-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivov70": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-v70/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivov70elite": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-v70-elite/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivov9pro": {
+    "storage": [
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-v9-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivox100pro5g": {
+    "storage": [
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-x100-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivox200": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-x200/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivox200fe": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-x200-fe/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivox200pro": {
+    "storage": [
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-x200-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivox3005g": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-x300-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivox300pro5g": {
+    "storage": [
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-x300-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivox50": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-x50/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivox50pro": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-x50-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivox60": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-x60/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivox60pro": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-x60-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivox60proplus": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-x60-pro-plus/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivox70pro": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-x70-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivox70proplus": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-x70-pro-plus/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivox80": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-x80/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivox80pro5g": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-x80-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivox90pro": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-x90-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivox90pro5g": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-x90-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy01": {
+    "storage": [
+      "32 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y01/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy01a": {
+    "storage": [
+      "32 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y01a/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy02": {
+    "storage": [
+      "32 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y02/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy02t": {
+    "storage": [
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y02t/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy1005g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y100-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy100a5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y100a-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy115g": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y11-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy12": {
+    "storage": [
+      "32 GB",
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y12/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy12g": {
+    "storage": [
+      "32 GB",
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y12g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy12s": {
+    "storage": [
+      "32 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y12s/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy15c": {
+    "storage": [
+      "32 GB",
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y15c/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy15s2021": {
+    "storage": [
+      "32 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y15s-2021/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy16": {
+    "storage": [
+      "32 GB",
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y16/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy17s": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y17s/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy195g": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y19-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy20": {
+    "storage": [
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y20/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy2005g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y200-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy200pro5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y200-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy200e5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y200e-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy20a": {
+    "storage": [
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y20a/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy20g": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y20g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy20i": {
+    "storage": [
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y20i/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy20t": {
+    "storage": [
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y20t/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy212021": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y21-2021/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy21a": {
+    "storage": [
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y21a/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy21e": {
+    "storage": [
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y21e/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy21g": {
+    "storage": [
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y21g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy21t": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y21t/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy222022": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y22-2022/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy27": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y27/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy28": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y28/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy28e5g": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y28e-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy28s5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y28s-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy295g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y29-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy30": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y30/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy3005g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y300-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy300plus": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y300/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy312021": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y31-2021/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy315g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y31-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy31pro5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y31-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy33s": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y33s/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy33t": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y33t/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy35": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y35/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy36": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y36/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy395g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y39-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy4005g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y400-5g-2/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy400pro5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y400-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy50": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y50/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy512020": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y51-2020/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy51a": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y51a/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy53s": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y53s/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy565g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y56-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy585g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y58-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy725g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y72-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy73": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y73/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy75": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y75/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoy755g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-y75-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoyt1": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-yt1/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoyt1x": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-yt1x/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoz1pro": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-z1-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "vivoz1x": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/vivo-z1x/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "redmia2plus": {
+    "storage": [
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/redmi-a2-plus/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "redmia3x": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/redmi-a3x/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "redmia45g": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/redmi-14c-5g-2/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "redminote135g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/redmi-note-13-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "redminote13pro5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/redmi-note-13-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "redminote13proplus5g": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/redmi-note-13-pro-plus-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "redminote145g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/redmi-note-14-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "redminote14pro5g": {
+    "storage": [
+      "128 GB",
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/redmi-note-14-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "redminote14proplus5g": {
+    "storage": [
+      "128 GB",
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/redmi-note-14-pro-plus-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "redminote14se5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/%e2%82%b98149-8/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "xiaomi10tpro": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/xiaomi-10t-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "xiaomi11ihypercharge5g": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/xiaomi-11i-hypercharge-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "xiaomi12pro5g": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/xiaomi-12-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "xiaomi13pro5g": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/xiaomi-13-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "xiaomi14civi": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/xiaomi-14-civi/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "xiaomi14ultra5g": {
+    "storage": [
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/xiaomi-14-ultra-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "xiaomi155g": {
+    "storage": [
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/xiaomi-15-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "xiaomi15ultra5g": {
+    "storage": [
+      "512 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/xiaomi-15-ultra-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "xiaomimi10i": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/xiaomi-mi-10i/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "xiaomimi10t": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/xiaomi-mi-10t/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "xiaomimi11ultra5g": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/xiaomi-mi-11-ultra-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "xiaomimia2": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/xiaomi-mi-a2/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "xiaomimia3": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/xiaomi-mi-a3/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "xiaomiredmi10power": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/xiaomi-redmi-10-power/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "xiaomiredmi10prime": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/xiaomi-redmi-10-prime-2/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "xiaomiredmi10prime2022": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/xiaomi-redmi-10-prime-2022/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "xiaomiredmi10a": {
+    "storage": [
+      "32 GB",
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/xiaomi-redmi-10a/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "xiaomiredmi11prime": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/xiaomi-redmi-11-prime/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "xiaomiredmi11prime5g": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/xiaomi-redmi-11-prime-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "xiaomiredmi12": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/xiaomi-redmi-12/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "xiaomiredmi125g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/xiaomi-redmi-12-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "xiaomiredmi12c": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/xiaomi-redmi-12c/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "xiaomiredmik20": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/xiaomi-redmi-k20/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "xiaomiredmik50i5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/xiaomi-redmi-k50i-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "xiaomiredminote10": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/xiaomi-redmi-note-10/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "xiaomiredminote10pro": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/xiaomi-redmi-note-10-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "xiaomiredminote10promax": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/xiaomi-redmi-note-10-pro-max/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "xiaomiredminote10s": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/xiaomi-redmi-note-10s/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "xiaomiredminote10t5g": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/xiaomi-redmi-note-10t-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "xiaomiredminote11": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/xiaomi-redmi-note-11/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "xiaomiredminote11pro": {
+    "storage": [
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/xiaomi-redmi-note-11-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "xiaomiredminote11proplus5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/xiaomi-redmi-note-11-pro-plus-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "xiaomiredminote11s": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/xiaomi-redmi-note-11s/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "xiaomiredminote11se": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/xiaomi-redmi-note-11se/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "xiaomiredminote11t5g": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/xiaomi-redmi-note-11t-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "xiaomiredminote12": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/xiaomi-redmi-note-12/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "xiaomiredminote125g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/xiaomi-redmi-note-12-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "xiaomiredminote12pro5g": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/xiaomi-redmi-note-12-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "xiaomiredminote12proplus5g": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/xiaomi-redmi-note-12-pro-plus-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "xiaomiredminote7": {
+    "storage": [
+      "32 GB",
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/xiaomi-redmi-note-7/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "xiaomiredminote7s": {
+    "storage": [
+      "32 GB",
+      "64 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/xiaomi-redmi-note-7s/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "xiaomiredminote8": {
+    "storage": [
+      "32 GB",
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/xiaomi-redmi-note-8/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "xiaomiredminote8pro": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/xiaomi-redmi-note-8-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "xiaomiredminote9": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/xiaomi-redmi-note-9/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "xiaomiredminote9pro": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/xiaomi-redmi-note-9-pro/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "xiaomiredminote9promax": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/xiaomi-redmi-note-9-pro-max/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "motorola": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://revaluegadgets.com/product/moto-edge-50-pro-5g/"
+    ],
+    "evidence": "reference-catalogue"
+  },
+  "motorazr60": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://en-in.support.motorola.com/app/answers/detail/a_id/187126/~/specifications---motorola-razr-60"
+    ],
+    "evidence": "manufacturer"
+  },
+  "opporeno10proplus5g": {
+    "storage": [
+      "256 GB"
+    ],
+    "sources": [
+      "https://www.oppo.com/in/smartphones/series-reno/reno10-pro-plus/specs/"
+    ],
+    "evidence": "manufacturer"
+  },
+  "xiaomimi10": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://www.gadgets360.com/mobiles/news/xiaomi-mi-10-price-in-india-rs-49999-launch-specifications-features-pre-orders-today-2225359"
+    ],
+    "evidence": "published-specifications"
+  },
+  "xiaomiredmi10": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://www.mi.com/in/product/redmi-10/specs/"
+    ],
+    "evidence": "manufacturer"
+  },
+  "xiaomiredmik20pro": {
+    "storage": [
+      "128 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://www.mi.com/in/redmi-k20-pro/specs/"
+    ],
+    "evidence": "manufacturer"
+  },
+  "xiaomiredminote10lite": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://www.gadgets360.com/mobiles/news/redmi-note-10-lite-price-in-india-rs-13999-15999-16999-launch-sale-date-october-2-specifications-2559927"
+    ],
+    "evidence": "published-specifications"
+  },
+  "xiaomiredminote7pro": {
+    "storage": [
+      "64 GB",
+      "128 GB"
+    ],
+    "sources": [
+      "https://www.mi.com/in/redmi-note-7-pro/specs"
+    ],
+    "evidence": "manufacturer"
+  },
+  "macbookm2": {
+    "storage": [
+      "256 GB",
+      "512 GB",
+      "1 TB",
+      "2 TB"
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/111867"
+    ],
+    "evidence": "manufacturer"
+  },
+  "macbookm1": {
+    "storage": [
+      "128 GB",
+      "256 GB",
+      "512 GB",
+      "1 TB",
+      "2 TB"
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/111883"
+    ],
+    "evidence": "manufacturer"
+  },
+  "galaxybook": {
+    "storage": [
+      "256 GB",
+      "512 GB"
+    ],
+    "sources": [
+      "https://www.samsung.com/uk/computers/galaxy-book/galaxy-book4-15-6-inch-13th-i5-8gb-256gb-np750xgj-kg2uk/",
+      "https://www.samsung.com/us/computing/galaxy-books/galaxy-book4-series/buy/?modelCode=NP750QFG-KA2US"
+    ],
+    "evidence": "manufacturer"
+  },
+  "ipad": {
+    "storage": [
+      "64 GB",
+      "256 GB"
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/111887"
+    ],
+    "evidence": "manufacturer"
+  },
+  "applewatch": {
+    "storage": [
+      "64 GB"
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/111833"
+    ],
+    "evidence": "manufacturer"
+  },
+  "galaxywatch": {
+    "storage": [
+      "16 GB"
+    ],
+    "sources": [
+      "https://www.samsung.com/in/watches/galaxy-watch/galaxy-watch6-44mm-silver-lte-sm-r945fzsains/"
+    ],
+    "evidence": "manufacturer"
+  },
+  "onepluswatch": {
+    "storage": [
+      "32 GB"
+    ],
+    "sources": [
+      "https://www.oneplus.com/hk/oneplus-watch-2"
+    ],
+    "evidence": "manufacturer"
+  },
+  "ipadpro": {
+    "storage": [
+      "128 GB",
+      "256 GB",
+      "512 GB",
+      "1 TB",
+      "2 TB"
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/111842"
+    ],
+    "evidence": "manufacturer"
+  }
+}

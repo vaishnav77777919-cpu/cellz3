@@ -1,0 +1,22 @@
+{
+  "total": 778,
+  "counts": {
+    "Apple": 40,
+    "Google": 15,
+    "Infinix": 15,
+    "iQOO": 33,
+    "Motorola": 27,
+    "Nothing": 11,
+    "OnePlus": 40,
+    "Oppo": 93,
+    "POCO": 30,
+    "Realme": 132,
+    "Samsung": 130,
+    "TECNO": 15,
+    "Vivo": 126,
+    "Xiaomi": 71
+  },
+  "pages": 113,
+  "pageFailures": [],
+  "imageFailures": []
+}

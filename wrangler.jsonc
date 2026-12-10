@@ -1,0 +1,10 @@
+{
+  // Cloudflare Workers deploy config. Build first with `bun run build`; on Cloudflare the output lands in .output/.
+  "name": "cellz3",
+  "main": ".output/server/index.mjs",
+  "compatibility_date": "2025-09-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "no_bundle": true,
+  "rules": [{ "type": "ESModule", "globs": ["**/*.mjs", "**/*.js"] }],
+  "assets": { "binding": "ASSETS", "directory": ".output/public" }
+}
